@@ -2,3 +2,4 @@
 .env
 *.local.json
 *.local.toml
+.DS_Store
