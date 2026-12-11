@@ -1,0 +1,19 @@
+# Maintainer tips wallet: paste your existing public addresses (no seed needed).
+[maintainer]
+note = "Support the maintainer / open-source tooling"
+btc = "bc1q..."
+evm = "0x..."
+tron = "T..."
+solana = "..."
+ton = "UQ..."
+monero = "4..."
+
+[[goals]]
+id = "ru-audiobook"
+name = "Русская аудиокнига"
+target_usd = 35.0
+
+[[goals]]
+id = "ja-audiobook"
+name = "日本語版オーディオブック"
+target_usd = 35.0
